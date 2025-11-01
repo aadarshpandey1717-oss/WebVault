@@ -1,0 +1,37 @@
+:root{
+  --bg:#ffffff; --card:#f7fbff; --muted:#6b7280; --accent:#0f6efd; --radius:14px;
+  --shadow: 0 8px 24px rgba(15,30,37,0.06);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#f8fbff,#ffffff);color:#071226}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+.site-header{padding:20px 0}
+.brand h1{margin:0;font-size:26px;color:var(--accent)}
+.tag{margin-top:6px;color:var(--muted)}
+.actions{display:flex;gap:12px;align-items:center}
+#search{padding:10px 12px;border-radius:10px;border:1px solid #e6eefc;min-width:240px;box-shadow:var(--shadow)}
+.social a{color:var(--accent);text-decoration:none;font-weight:600}
+
+/* filters */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.pill{background:transparent;border:1px solid #eef6ff;padding:8px 12px;border-radius:999px;cursor:pointer;color:var(--muted);font-weight:600}
+.pill.active{background:linear-gradient(90deg,var(--accent),#0b5ee6);color:white;box-shadow:var(--shadow)}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:white;border-radius:12px;padding:14px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;gap:8px}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(14,30,37,0.08)}
+.card .thumb{height:120px;border-radius:8px;background-size:cover;background-position:center}
+.card h3{margin:0;font-size:18px;color:#07294a}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.card .btn{margin-top:auto;display:inline-block;padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#0b5ee6);color:white;text-decoration:none;font-weight:700}
+
+/* footer */
+.footer{margin:36px 0 80px;padding:22px;border-radius:12px;background:linear-gradient(180deg,#ffffff,#fbfdff);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;color:var(--muted)}
+
+/* responsive */
+@media(max-width:640px){
+  .actions{flex-direction:column;align-items:flex-start}
+  #search{width:100%}
+}
